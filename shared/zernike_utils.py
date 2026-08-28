@@ -27,7 +27,16 @@ def return_zernike_nl(order, print_output = True):
             l_holder.append(l)
             
     return n_holder,l_holder
-   
+
+def radially_symmetric_indices(n_modes):
+    #0-based column indices among the first n_modes Zernike terms with m=0 (piston, defocus, spherical family)
+    order = 0
+    n_list, l_list = return_zernike_nl(order, print_output=False)
+    while len(l_list) < n_modes:
+        order += 1
+        n_list, l_list = return_zernike_nl(order, print_output=False)
+    return [i for i in range(n_modes) if l_list[i] == 0]
+
 def calculate_error_per_order(M,C,Z):
     n,l = return_zernike_nl(12,print_output = False)
     error = []

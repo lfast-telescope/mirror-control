@@ -31,11 +31,10 @@ def propagate_wavefront(avg_ref, clear_aperture_outer, clear_aperture_inner, Z=N
 
     if use_best_focus:
         if Z == None:
-            Z = General_zernike_matrix(36, int(clear_aperture_radius * 1e6), int(ID * 1e6))
+            Z = General_zernike_matrix(36, int(clear_aperture_outer / 2 * 1e6), int(clear_aperture_inner * 1e6))
 
         prop_ref = optimize_focus(prop_ref, Z, clear_aperture_outer, clear_aperture_inner, wavelength=[1e-6])
-
-    focal_length = clear_aperture_outer * 3.5
+    focal_length = clear_aperture_outer * 3.33
     grid = make_pupil_grid(500, clear_aperture_outer)
 
     if fiber_diameters is None:

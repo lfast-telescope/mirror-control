@@ -1,0 +1,31 @@
+# mirror_control/config/pupil_geometry.yaml
+# Optical geometry, pupil registration, spider vanes, and CWFS parameters
+
+telescope:
+  mirror_num: "10"
+  coated: true
+  primary_diameter_m: 0.760           # Outer diameter (30 inches coated clear aperture = 0.760 m)
+  central_obscuration_m: 0.0762       # Inner diameter (3 inches = 0.0762 m, obscuration ratio = 0.10)
+  focal_ratio: 3.5                    # Primary mirror f/#
+  wavelength_ref_m: 650.0e-9          # Central sensing wavelength (650 nm)
+  grid_resolution: 500                # Grid dimension (500x500 pixels)
+
+pupil_registration:
+  auto_calibrate_at_start: true       # Run single-actuator registration poke at session start
+  clocking_angle_deg: -178.58         # Baseline nominal clocking offset relative to TEC #1
+  parity: -1                          # Mirror parity flip (-1 for reflected pupil)
+  radial_scale_px: 240.4              # Clear aperture radius in pixels on 500x500 grid
+  center_y_px: 250.0                  # Pupil center Y
+  center_x_px: 250.0                  # Pupil center X
+
+spider_vanes:
+  enabled: true
+  num_vanes: 4
+  angles_deg: [45.0, 135.0, 225.0, 315.0]
+  width_m: 0.015                      # 15 mm vane thickness
+
+cwfs_hardware:
+  delta_z_nominal_m: 0.0012           # ±1.2 mm defocus translation travel
+  camera_pixel_size_m: 2.4e-6         # ZWO ASI183 detector pixel size (2.4 µm)
+  num_defocus_frames: 8               # Number of frames averaged per defocus state
+  checkpoint_path: "C:/Users/lfast-admin/Documents/git/checkpoints/rodcnn"

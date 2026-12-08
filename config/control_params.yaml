@@ -1,0 +1,25 @@
+# mirror_control/config/control_params.yaml
+# Closed-loop control and safety configuration for M10 primary mirror
+
+control:
+  gain: 0.08                          # Closed-loop integrator gain g
+  leak: 1.0                           # 1.0 for lab pure integrator, 0.99 for on-sky leaky integrator
+  max_current_a: 0.6                  # Hardware maximum current per TEC channel (Amps, quasi-linear range)
+  max_power_w: 100.0                  # Total mirror cell power dissipation limit (Watts)
+  tec_resistance_ohm: 3.2             # Per-actuator electrical resistance (Ohms)
+  max_slew_rate_a_per_step: 0.6       # Slew limit per control step
+  settling_time_s: 600.0              # Thermal settling delay (seconds, 10 min)
+  align_period_s: 60.0                # Newport alignment correction interval during settling (seconds)
+  newport_com_port: "COM3"            # Newport SMC100 stage COM port
+  newport_channels: 3                 # Number of Newport SMC100 channels (tip, tilt, focus)
+  newport_gain: 0.5                   # Alignment stage feedback gain
+  align_frames_avg: 10                # 4Sight frames averaged for alignment check
+  svd_condition_cutoff: 0.1          # sigma_r / sigma_1 truncation ratio (r ≈ 8-12)
+  max_svd_modes: 8                    # Subspace restriction: astigmatism, trefoil, quatrefoil, pentafoil
+  tikhonov_regularization: 0.0        # Optional damping on small singular values
+  csv_command_path: "C:/Users/lfast-admin/Documents/LFAST_TEC/PMC_GUI/tables/updating_tec.csv"
+
+telemetry:
+  log_dir: "logs/telemetry/"
+  save_opd_maps: true
+  save_psf_frames: true

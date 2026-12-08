@@ -1,4 +1,5 @@
-#!/usr/bin/env python3
+#%%#!/usr/bin/env python3
+
 """
 LFAST Mirror Control System
 Main integration script for active optics control using multiple wavefront sensing methods.
@@ -12,7 +13,6 @@ from pathlib import Path
 PROJECT_ROOT = Path(__file__).parent
 sys.path.extend([
     str(PROJECT_ROOT / "interferometer"),
-    str(PROJECT_ROOT / "SHWFS"), 
     str(PROJECT_ROOT / "phase_retrieval"),
     str(PROJECT_ROOT / "shared")
 ])
@@ -20,10 +20,6 @@ sys.path.extend([
 def main():
     """Main entry point for mirror control system."""
     print("LFAST Mirror Control System")
-    print("Available measurement methods:")
-    print("1. Interferometer")
-    print("2. SHWFS")
-    print("3. Phase Retrieval")
     
     # Import and test submodules
     try:
@@ -31,13 +27,6 @@ def main():
         print("✓ Interferometer module loaded")
     except ImportError as e:
         print(f"✗ Interferometer module error: {e}")
-    
-    try:
-        # Test SHWFS import (adjust based on actual module structure)
-        import SHWFS
-        print("✓ SHWFS module loaded")
-    except ImportError as e:
-        print(f"✗ SHWFS module error: {e}")
     
     try:
         # Test phase retrieval import (adjust based on actual module structure)
@@ -48,3 +37,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# %%

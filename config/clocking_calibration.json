@@ -1,0 +1,77 @@
+{
+  "mirror_num": "10",
+  "calibrated_at": "2026-10-04 22:29:05",
+  "clocking_angle_deg": 1.275,
+  "parity": 1,
+  "correlation_score": 0.9359,
+  "registration_method": "modal",
+  "disagreement_deg": 1.35,
+  "winning_reason": "Only Modal valid (Spatial invalid or unavailable)",
+  "poke_pattern": {
+    "1": 1.0,
+    "11": 1.0
+  },
+  "status": "calibrated",
+  "spatial_details": {
+    "primary_tec": 1,
+    "secondary_tec": 11,
+    "nominal_primary_theta_deg": 75.0,
+    "nominal_secondary_theta_deg": -75.0,
+    "nominal_separation_deg": -150.0,
+    "empirical_separation_deg": 95.027,
+    "primary_peak_px": [
+      80.75,
+      91.62
+    ],
+    "secondary_peak_px": [
+      421.05,
+      94.77
+    ],
+    "primary_angle_deg": 132.961,
+    "secondary_angle_deg": -132.012,
+    "th1_clocking_cand_deg": -152.039,
+    "th11_clocking_cand_deg": 152.988,
+    "secondary_clocking_cand_deg": 152.988,
+    "th_discrepancy_deg": 54.973,
+    "disagreement_deg": 54.973,
+    "angular_error_deg": 54.973,
+    "parity_contrast": 0.353,
+    "peak1_snr": 4.72,
+    "peak11_snr": 4.17,
+    "secondary_peak_snr": 4.17,
+    "radial_distance_px": 230.74,
+    "pupil_center_px": [
+      249.78,
+      249.04
+    ],
+    "pupil_radius_px": 238.16,
+    "sequential_mode": true
+  },
+  "modal_details": {
+    "primary_tec": 1,
+    "secondary_tec": 11,
+    "theta_1_deg": 0.6,
+    "theta_2_deg": 1.95,
+    "corr_1": 0.9584,
+    "corr_2": 0.9134,
+    "parity": 1,
+    "disagreement_deg": 1.35,
+    "mean_correlation": 0.9359,
+    "cand_pos": {
+      "th1": 0.6,
+      "th2": 1.95,
+      "disagreement": 1.35,
+      "mean_corr": 0.9359,
+      "c1": 0.9584,
+      "c2": 0.9134
+    },
+    "cand_neg": {
+      "th1": -148.45,
+      "th2": 151.35,
+      "disagreement": 60.2,
+      "mean_corr": 0.9367,
+      "c1": 0.9572,
+      "c2": 0.9161
+    }
+  }
+}

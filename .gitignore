@@ -56,3 +56,14 @@ coverage.xml
 # OS
 .DS_Store
 Thumbs.db
+
+# Local artifacts, logs, backups, and external nested repos
+nn_WFS/
+*.pkl
+reports/
+*.orig
+*.bak
+error_log.txt
+GEMINI.md
+interaction_matrix.png
+interferomter/
